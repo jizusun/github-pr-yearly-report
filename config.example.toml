@@ -1,0 +1,11 @@
+[github]
+# Leave org blank to search all repositories accessible to the authenticated user.
+org = ""
+# Leave author blank to use the account authenticated with gh.
+author = ""
+year = 2026
+
+[output]
+# Paths are relative to this configuration file.
+jsonl = "data/prs.jsonl"
+report = "data/report.md"
